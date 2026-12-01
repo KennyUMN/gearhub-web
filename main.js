@@ -118,25 +118,8 @@ function initNav() {
   onScroll();
 }
 
-function initReveal() {
-  const targets = document.querySelectorAll(".section__head, .split > *, .layer, .compare-card, .road__item, .team li, .calc, .table-wrap");
-  if (!("IntersectionObserver" in window)) return;
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (!e.isIntersecting) return;
-      e.target.classList.add("is-in");
-      io.unobserve(e.target);
-    });
-  }, { rootMargin: "0px 0px -10% 0px" });
-  targets.forEach((t, i) => {
-    t.classList.add("reveal");
-    t.style.transitionDelay = `${(i % 4) * 70}ms`;
-    io.observe(t);
-  });
-}
 
 initNav();
 initCatalog();
 initSteps();
 initCalc();
-initReveal();

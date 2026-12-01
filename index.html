@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -67,10 +68,10 @@
           </ul>
         </div>
         <div class="hero__phones" aria-label="Tampilan aplikasi GearHub">
-          <figure class="phone phone--back">
+          <figure class="shot shot--back">
             <img src="assets/screens/detail.webp" alt="Halaman detail Nikon Z5 seharga Rp175.000 per hari" width="540" height="1148">
           </figure>
-          <figure class="phone phone--front">
+          <figure class="shot shot--front">
             <img src="assets/screens/home.webp" alt="Beranda aplikasi GearHub dengan lokasi Gading Serpong dan kategori gear" width="540" height="1148">
           </figure>
         </div>
@@ -101,8 +102,7 @@
     <section class="section" id="masalah">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Masalahnya</p>
-          <h2>Gear mahal ada di mana-mana, tapi susah disewa.</h2>
+          <h2>Gear mahal ada di mana‑mana, tapi susah disewa.</h2>
           <p class="section__lead">Satu paket kamera, lensa, gimbal, lighting, dan audio harganya Rp20–45 juta. Penyewa terpaksa ke rental luar, sementara pemilik takut meminjamkan alatnya.</p>
         </header>
         <div class="split">
@@ -144,30 +144,29 @@
     <section class="section section--tint" id="cara-kerja">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Cara kerja</p>
           <h2>Dari cari gear sampai alat kembali, semua di satu aplikasi.</h2>
         </header>
         <div class="flow">
           <ol class="steps" role="tablist" aria-label="Langkah menyewa">
             <li><button class="step is-active" role="tab" aria-selected="true" data-screen="location">
               <span class="step__n">1</span>
-              <span><strong>Masuk dan pilih lokasi</strong><em>Daftar pakai email kampus dan foto KTM, lalu pilih area terdekat seperti Gading Serpong, BSD City, atau Kelapa Dua.</em></span>
+              <span><strong>Masuk dan pilih lokasi</strong><span class="step__desc">Daftar pakai email kampus dan foto KTM, lalu pilih area terdekat seperti Gading Serpong, BSD City, atau Kelapa Dua.</span></span>
             </button></li>
             <li><button class="step" role="tab" aria-selected="false" data-screen="search">
               <span class="step__n">2</span>
-              <span><strong>Cari gear terdekat</strong><em>Cari berdasarkan nama, filter Kamera, Lensa, Audio, atau Lighting, dan lihat jaraknya dari lokasimu.</em></span>
+              <span><strong>Cari gear terdekat</strong><span class="step__desc">Cari berdasarkan nama, filter Kamera, Lensa, Audio, atau Lighting, dan lihat jaraknya dari lokasimu.</span></span>
             </button></li>
             <li><button class="step" role="tab" aria-selected="false" data-screen="spec">
               <span class="step__n">3</span>
-              <span><strong>Cek detail dan kelengkapan</strong><em>Lihat foto, spesifikasi, isi paket, rating, dan profil pemiliknya sebelum menyewa.</em></span>
+              <span><strong>Cek detail dan kelengkapan</strong><span class="step__desc">Lihat foto, spesifikasi, isi paket, rating, dan profil pemiliknya sebelum menyewa.</span></span>
             </button></li>
             <li><button class="step" role="tab" aria-selected="false" data-screen="calendar">
               <span class="step__n">4</span>
-              <span><strong>Pilih tanggal, bayar, ambil</strong><em>Cek ketersediaan, bayar lewat QRIS, e-wallet, atau transfer. Serah terima di titik temu kampus.</em></span>
+              <span><strong>Pilih tanggal, bayar, ambil</strong><span class="step__desc">Cek ketersediaan, bayar lewat QRIS, e-wallet, atau transfer. Serah terima di titik temu kampus.</span></span>
             </button></li>
           </ol>
           <div class="flow__stage">
-            <figure class="phone phone--solo">
+            <figure class="shot shot--solo">
               <img id="flow-screen" src="assets/screens/location.webp" alt="Halaman pilih lokasi di aplikasi GearHub" width="540" height="1148">
             </figure>
           </div>
@@ -180,24 +179,20 @@
       <div class="hero__orb hero__orb--c" aria-hidden="true"></div>
       <div class="wrap">
         <header class="section__head section__head--light">
-          <p class="eyebrow eyebrow--yellow">Keamanan berlapis</p>
           <h2>Jaminannya bukan uang tunai, tapi sistem.</h2>
           <p class="section__lead">Tiga lapis perlindungan menggantikan KTP yang ditahan dan deposit jutaan rupiah.</p>
         </header>
         <div class="layers">
           <article class="layer">
-            <p class="layer__n">01</p>
-            <h3>Identitas terverifikasi</h3>
+            <h3><span class="layer__n">01</span>Identitas terverifikasi</h3>
             <p>Setiap akun memakai email kampus resmi dan foto KTM aktif. Tidak ada akun anonim, jadi niat membawa kabur alat langsung tertutup.</p>
           </article>
           <article class="layer">
-            <p class="layer__n">02</p>
-            <h3>Dana ditahan (micro-escrow)</h3>
+            <h3><span class="layer__n">02</span>Dana ditahan (micro-escrow)</h3>
             <p>Uang sewa ditahan sistem dan baru cair ke pemilik setelah alat kembali utuh. Penyewa terlindungi dari alat cacat, pemilik pasti dibayar.</p>
           </article>
           <article class="layer">
-            <p class="layer__n">03</p>
-            <h3>Laporan kondisi AI</h3>
+            <h3><span class="layer__n">03</span>Laporan kondisi AI</h3>
             <p>Sebelum serah terima, kedua pihak memotret 4 sudut standar: bodi, dudukan lensa, kaca optik, dan sensor. AI menandai cacat yang sudah ada sebagai acuan.</p>
           </article>
         </div>
@@ -240,7 +235,6 @@
       <div class="wrap">
         <header class="section__head section__head--row">
           <div>
-            <p class="eyebrow">Katalog</p>
             <h2>Gear yang sudah ada di GearHub.</h2>
           </div>
           <div class="chips" role="group" aria-label="Filter kategori">
@@ -260,7 +254,6 @@
     <section class="section section--tint" id="pemilik">
       <div class="wrap owner">
         <div class="owner__copy">
-          <p class="eyebrow">Untuk pemilik gear</p>
           <h2>Kamera di kos bisa jadi uang saku.</h2>
           <p class="section__lead">Pasang gear-mu lewat menu Tambah gear, atur harga per hari, dan pantau jadwal sewa dari aplikasi. Uang sewa cair otomatis setelah alat kembali dan dicek.</p>
           <ul class="ticks">
@@ -292,7 +285,6 @@
     <section class="section" id="banding">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Perbandingan</p>
           <h2>GearHub dibanding rental komersial.</h2>
         </header>
         <div class="table-wrap">
@@ -316,7 +308,6 @@
     <section class="section section--tint" id="pasar">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Rencana tumbuh</p>
           <h2>Mulai dari satu kampus, lalu ke kreator se-Tangerang Raya.</h2>
         </header>
         <ol class="road">
@@ -343,15 +334,14 @@
     <section class="section" id="tim">
       <div class="wrap">
         <header class="section__head">
-          <p class="eyebrow">Tim</p>
           <h2>Kebetulan berempat.</h2>
           <p class="section__lead">Mahasiswa Universitas Multimedia Nusantara yang membangun GearHub untuk mata kuliah Technopreneurship.</p>
         </header>
         <ul class="team">
-          <li><span class="avatar">AA</span><strong>Amanda Aliyah</strong><em>Autentikasi dan navigasi</em></li>
-          <li><span class="avatar avatar--y">AR</span><strong>Aisha Reissani Sopyan</strong><em>Desain sistem dan beranda</em></li>
-          <li><span class="avatar">KV</span><strong>Kenny Valent Winalda Sembiring</strong><em>Pencarian dan detail gear</em></li>
-          <li><span class="avatar avatar--y">VZ</span><strong>Vaurolla Az Zahra</strong><em>Sewa dan pembayaran</em></li>
+          <li><span class="avatar">AA</span><strong>Amanda Aliyah</strong><span class="team__role">Autentikasi dan navigasi</span></li>
+          <li><span class="avatar avatar--y">AR</span><strong>Aisha Reissani Sopyan</strong><span class="team__role">Desain sistem dan beranda</span></li>
+          <li><span class="avatar">KV</span><strong>Kenny Valent Winalda Sembiring</strong><span class="team__role">Pencarian dan detail gear</span></li>
+          <li><span class="avatar avatar--y">VZ</span><strong>Vaurolla Az Zahra</strong><span class="team__role">Sewa dan pembayaran</span></li>
         </ul>
       </div>
     </section>
@@ -360,7 +350,6 @@
     <section class="section section--tint" id="faq">
       <div class="wrap faq">
         <header class="section__head">
-          <p class="eyebrow">FAQ</p>
           <h2>Yang sering ditanyakan.</h2>
         </header>
         <div class="faq__list">
@@ -396,8 +385,10 @@
     <section class="cta" id="mulai">
       <div class="hero__orb hero__orb--d" aria-hidden="true"></div>
       <div class="wrap cta__inner">
-        <h2>Lihat GearHub dari dekat.</h2>
-        <p>Buka prototipe desainnya di Figma atau lihat kode aplikasi Android-nya di GitHub.</p>
+        <div>
+          <h2>Lihat GearHub dari dekat.</h2>
+          <p>Buka prototipe desainnya di Figma atau lihat kode aplikasi Android-nya di GitHub.</p>
+        </div>
         <div class="hero__actions">
           <a class="btn btn--yellow" href="https://www.figma.com/design/egT6IDjLrYFLF5SalF4sqQ/GearHub" target="_blank" rel="noopener">Buka prototipe Figma</a>
           <a class="btn btn--white" href="https://github.com/aishareissani/GearHub" target="_blank" rel="noopener">Kode aplikasi di GitHub</a>
