@@ -172,7 +172,7 @@ button { font: inherit; color: inherit; }
 .cc-box--total dl { margin: 12px 0 0; display: grid; gap: 8px; font-size: 15px; }
 .cc-box--total dl div { display: flex; justify-content: space-between; gap: 12px; }
 .cc-box--total dd { margin: 0; font-weight: 600; white-space: nowrap; }
-.cc-box--total .neg { color: var(--red); }
+.cc-box--total .pos { color: var(--blue); }
 .cc-box--total .sum { border-top: 1px solid #cfcfcf; padding-top: 10px; font-weight: 800; }
 .cc-box--total .sum dd { font-size: 19px; font-weight: 800; }
 .compare-card__note { margin-top: 18px; font-size: 15px; color: var(--ink-2); }
@@ -302,6 +302,19 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius
   .card, .layer, .road__item, .calc { padding: 24px; }
   .step { padding: 18px; gap: 14px; }
   .hero__actions .btn { flex: 1 1 auto; }
+
+  /* Comparison table stacks into one card per row */
+  .table-wrap { overflow: visible; border: 0; }
+  .compare { min-width: 0; }
+  .compare thead { display: none; }
+  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; width: 100%; }
+  .compare tr { border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; margin-bottom: 12px; }
+  .compare tbody th { width: 100%; padding: 14px 16px; background: var(--tint); }
+  .compare td { padding: 12px 16px; }
+  .compare td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+  .compare td.hl::before { color: var(--blue); }
+  .compare tbody tr:last-child > * { border-bottom: 1px solid var(--line); }
+  .compare tbody tr > *:last-child { border-bottom: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
